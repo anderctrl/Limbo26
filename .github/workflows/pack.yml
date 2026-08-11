@@ -26,6 +26,24 @@ jobs:
           options: |
             pack_directory = 'pack'
             output_file_path = '/tmp/pack.zip'
+      
+            ['betterhud_1_21_2/**']
+            force_include = true
+      
+            ['betterhud_1_21_4/**']
+            force_include = true
+      
+            ['betterhud_1_21_6/**']
+            force_include = true
+      
+            ['modelengine_1_21_2/**']
+            force_include = true
+      
+            ['modelengine_1_21_5/**']
+            force_include = true
+      
+            ['modelengine_1_21_6/**']
+            force_include = true
 
       - name: Create release
         uses: softprops/action-gh-release@v2
