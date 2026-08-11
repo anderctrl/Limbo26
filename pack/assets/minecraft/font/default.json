@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/death.png",
+      "ascent": 12,
+      "height": 24,
+      "chars": [ "\ue700" ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/revive.png",
+      "ascent": 12,
+      "height": 24,
+      "chars": [ "\ue701" ]
+    }
+  ]
+}

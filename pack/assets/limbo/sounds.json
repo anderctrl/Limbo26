@@ -1,0 +1,182 @@
+{
+    "dialog_limbo_complete": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:dialog_limbo_complete",
+                "stream": true
+            }
+        ]
+    },
+    "morioh": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:morioh",
+                "stream": true
+            }
+        ]
+    },
+    "radio_msg_1": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_msg_1",
+                "stream": true
+            }
+        ]
+    },
+    "radio_msg_2": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_msg_2",
+                "stream": true
+            }
+        ]
+    },
+    "radio_msg_3": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_msg_3",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_1": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_1",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_2": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_2",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_3": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_3",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_4": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_4",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_5": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_5",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_6": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_6",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_7": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_7",
+                "stream": true
+            }
+        ]
+    },
+    "radio_daily_8": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_daily_8",
+                "stream": true
+            }
+        ]
+    },
+    "radio_random_1": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:radio_random_1",
+                "stream": true
+            }
+        ]
+    },
+    "rotten_skeleton.hurt": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:rotten_skeleton_hurt",
+                "stream": true
+            }
+        ]
+    },
+    "rotten_skeleton.attack": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:rotten_skeleton_attack",
+                "stream": true
+            }
+        ]
+    },
+    "death": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:death",
+                "stream": true
+            }
+        ]
+    },
+    "revive": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:revive",
+                "stream": true
+            }
+        ]
+    },
+    "earthquake_start": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:earthquake_start",
+                "stream": true
+            }
+        ]
+    },
+    "bloodmoon_start": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "minecraft:bloodmoon_start",
+                "stream": true
+            }
+        ]
+    }
+}
