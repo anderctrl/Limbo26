@@ -15,6 +15,7 @@ jobs:
           packsquash_version: latest
           options: |
             pack_directory = 'pack'
+            output_file_path = '/tmp/pack.zip'
       - name: Tag and create release
         uses: softprops/action-gh-release@v2
         with:
