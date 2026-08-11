@@ -1,5 +1,8 @@
 name: Optimize resource pack
-on: [push]
+on:
+  push:
+    tags:
+      - '**'
 jobs:
   packsquash:
     name: Optimize resource pack
@@ -14,10 +17,9 @@ jobs:
         with:
           packsquash_version: latest
           options: |
-            pack_directory = 'pack'
+            pack_directory = '.'
             output_file_path = '/tmp/pack.zip'
-      - name: Tag and create release
+      - name: Create release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: action-v${{ github.run_number }}
           files: /tmp/pack.zip
