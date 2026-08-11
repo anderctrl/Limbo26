@@ -35,6 +35,9 @@ jobs:
       
             ['betterhud_1_21_6/**']
             force_include = true
+
+            ['betterhud_26_1/**']
+            force_include = true
       
             ['modelengine_1_21_2/**']
             force_include = true
@@ -43,6 +46,12 @@ jobs:
             force_include = true
       
             ['modelengine_1_21_6/**']
+            force_include = true
+
+            ['modelengine_26_1/**']
+            force_include = true
+
+            ['modelengine_26_2/**']
             force_include = true
 
       - name: Create release
