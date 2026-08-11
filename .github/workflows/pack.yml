@@ -15,3 +15,8 @@ jobs:
           packsquash_version: latest
           options: |
             pack_directory = 'pack'
+      - name: Tag and create release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: action-v${{ github.run_number }}
+          files: /tmp/pack.zip
