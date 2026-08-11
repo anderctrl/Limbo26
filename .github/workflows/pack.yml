@@ -24,7 +24,7 @@ jobs:
         with:
           packsquash_version: latest
           options: |
-            pack_directory = '.'
+            pack_directory = 'pack'
             output_file_path = '/tmp/pack.zip'
 
       - name: Create release
