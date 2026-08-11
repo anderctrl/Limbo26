@@ -1,17 +1,24 @@
 name: Optimize resource pack
+
 on:
   push:
     tags:
       - '**'
+
+permissions:
+  contents: write
+
 jobs:
   packsquash:
     name: Optimize resource pack
     runs-on: ubuntu-latest
+
     steps:
       - name: Clone repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
       - name: Run PackSquash
         uses: ComunidadAylas/PackSquash-action@v4
         with:
@@ -19,6 +26,7 @@ jobs:
           options: |
             pack_directory = '.'
             output_file_path = '/tmp/pack.zip'
+
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
